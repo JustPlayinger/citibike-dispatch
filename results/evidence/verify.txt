@@ -1,0 +1,3 @@
+hourly 3365727 mismatches 0
+forecast 50512 mismatches 0
+results\local.json

@@ -1,0 +1,59 @@
+{
+  "stages": [
+    {
+      "name": "A",
+      "job": "job_local903850806_0001",
+      "seconds": 160.363,
+      "input": 15397050,
+      "output": 15344656,
+      "shuffle": 3321208104,
+      "combine_in": 0,
+      "combine_out": 0
+    },
+    {
+      "name": "B",
+      "job": "job_local68257484_0002",
+      "seconds": 61.293,
+      "input": 15344656,
+      "output": 3365727,
+      "shuffle": 595547032,
+      "combine_in": 30689312,
+      "combine_out": 21276514
+    },
+    {
+      "name": "C",
+      "job": "job_local1494700540_0003",
+      "seconds": 6.108,
+      "input": 3365727,
+      "output": 50512,
+      "shuffle": 84182404,
+      "combine_in": 0,
+      "combine_out": 0
+    }
+  ],
+  "quality": {
+    "HEADER": 17,
+    "MALFORMED": 0,
+    "BAD_TIME": 0,
+    "BAD_ID": 0,
+    "MISSING_STATION": 52377,
+    "DUPLICATES": 0,
+    "CONFLICT_ROWS": 0,
+    "UNIQUE": 15344656
+  },
+  "checks": {
+    "hourly": {
+      "rows": 3365727,
+      "differences": 0
+    },
+    "forecast": {
+      "rows": 50512,
+      "differences": 0
+    }
+  },
+  "totals": [
+    15344656,
+    15344656
+  ],
+  "input_manifest_sha256": "1f714b424baf64d40e59d5a4c4afe2ae6e3f570a1aac3ad2ff81e187f416117e"
+}

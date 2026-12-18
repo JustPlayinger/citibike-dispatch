@@ -1,0 +1,10 @@
+test_budget (test_dispatch.TestDispatch.test_budget) ... ok
+test_cross_boundary (test_dispatch.TestDispatch.test_cross_boundary) ... ok
+test_isolated (test_dispatch.TestDispatch.test_isolated) ... ok
+test_random (test_dispatch.TestDispatch.test_random) ... ok
+test_rolling_and_conservation (test_dispatch.TestDispatch.test_rolling_and_conservation) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.095s
+
+OK

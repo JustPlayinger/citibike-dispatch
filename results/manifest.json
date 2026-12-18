@@ -1,0 +1,104 @@
+[
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202507-citibike-tripdata.zip",
+    "file": "202507-citibike-tripdata_1.csv",
+    "bytes": 194805356,
+    "sha256": "bc4804cb678c857f33152f3c8cb73faf6177a05dc4dfe6c7494d1d0bfa39e1a0"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202507-citibike-tripdata.zip",
+    "file": "202507-citibike-tripdata_2.csv",
+    "bytes": 195598814,
+    "sha256": "c000cf5f4074996a967dbc57e78dfe9909ee38cdaa9cbbc0c62cb047565b8259"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202507-citibike-tripdata.zip",
+    "file": "202507-citibike-tripdata_3.csv",
+    "bytes": 195432459,
+    "sha256": "fdefe72d5ccddbbd102e8d8ed791535e985bb66c27016104c5510b7ffa76fc1d"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202507-citibike-tripdata.zip",
+    "file": "202507-citibike-tripdata_4.csv",
+    "bytes": 194923791,
+    "sha256": "73ae6019e4f7508b6eb29a99897d99223b23e14e5aa56c04cc1fc7a6ba6fea4e"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202507-citibike-tripdata.zip",
+    "file": "202507-citibike-tripdata_5.csv",
+    "bytes": 193114516,
+    "sha256": "00a57efd7788906e5b8e6e015047e963799f36ad83994dcb01a868ebb763b5c5"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202508-citibike-tripdata.zip",
+    "file": "202508-citibike-tripdata_1.csv",
+    "bytes": 195192199,
+    "sha256": "7eee2a2fbac203273467243fa297d0bb549d06568168209056c245fa7ab2f145"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202508-citibike-tripdata.zip",
+    "file": "202508-citibike-tripdata_2.csv",
+    "bytes": 195757493,
+    "sha256": "e3bb14e30425cdebfeaf508d3ddbfb8a806e3d34a2d6870004829d31e12b75e8"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202508-citibike-tripdata.zip",
+    "file": "202508-citibike-tripdata_3.csv",
+    "bytes": 195237802,
+    "sha256": "ca0ae14732817851008cf1e89359cd0b7ecccf409e20e21aa3b10f17e6235736"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202508-citibike-tripdata.zip",
+    "file": "202508-citibike-tripdata_4.csv",
+    "bytes": 195371692,
+    "sha256": "8122986a601b2c041d6afdaf054382534df235afc00312ff25d62a8a7083d0fb"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202508-citibike-tripdata.zip",
+    "file": "202508-citibike-tripdata_5.csv",
+    "bytes": 194655743,
+    "sha256": "4adcc163b3c0282f30f007fab5b546183f631aaad05c384d65304b5e23cf899d"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202508-citibike-tripdata.zip",
+    "file": "202508-citibike-tripdata_6.csv",
+    "bytes": 24042874,
+    "sha256": "4c47744d72f6dbe78b7410e5aabd23b6a58157f8971f46d006c2132245cb77a1"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202509-citibike-tripdata.zip",
+    "file": "202509-citibike-tripdata_1.csv",
+    "bytes": 194907255,
+    "sha256": "f1de0ee02e78040fb804e7d5f984bf5565643c4f357e470378c898955faeedae"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202509-citibike-tripdata.zip",
+    "file": "202509-citibike-tripdata_2.csv",
+    "bytes": 195301083,
+    "sha256": "c3e5eebdeb7c0bc56558db86cdc7584a9cd94e7e1da9d3122fb64b95b7dadd4d"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202509-citibike-tripdata.zip",
+    "file": "202509-citibike-tripdata_3.csv",
+    "bytes": 195735022,
+    "sha256": "964defaa33c5fe29ab55a0b89220021aef2b00c72769c9fe146078a056013903"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202509-citibike-tripdata.zip",
+    "file": "202509-citibike-tripdata_4.csv",
+    "bytes": 195222673,
+    "sha256": "a7023d62e4b5bffaeda2690b92e5c9139038255a349ac24b4b7b3fecfb6820d8"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202509-citibike-tripdata.zip",
+    "file": "202509-citibike-tripdata_5.csv",
+    "bytes": 195147722,
+    "sha256": "a7396a68f40677bcaf9052f56bf5ea801529aa306af023e58dfbc5bd3766fe46"
+  },
+  {
+    "source": "https://s3.amazonaws.com/tripdata/202509-citibike-tripdata.zip",
+    "file": "202509-citibike-tripdata_6.csv",
+    "bytes": 56096775,
+    "sha256": "0be5d132bfdf9198c06e3553b6030d66d1544ec0834a176c5b1098f144ae4a92"
+  }
+]

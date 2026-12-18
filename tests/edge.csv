@@ -1,0 +1,9 @@
+ride_id,rideable_type,started_at,ended_at,start_station_name,start_station_id,end_station_name,end_station_id,start_lat,start_lng,end_lat,end_lng,member_casual
+T1,classic_bike,2025-08-25 07:55:04.010,2025-08-25 08:10:04.022,"A, west",001.10,B,002,40.74,-74,40.75,-74,member
+T1,classic_bike,2025-08-25 07:55:04.010,2025-08-25 08:10:04.022,"A, west",001.10,B,002,40.74,-74,40.75,-74,member
+T2,classic_bike,2025-08-31 23:55:00,2025-09-01 00:05:00,B,002,A,001.10,40.75,-74,40.74,-74,casual
+T3,classic_bike,2025-08-31 00:05:00,2025-08-30 23:55:00,B,002,A,001.10,40.75,-74,40.74,-74,casual
+T4,classic_bike,2025-08-31 23:55:00,2025-09-01 00:05:00,B,,A,001.10,40.75,-74,40.74,-74,casual
+T5,classic_bike,2025-08-31 08:00:00,2025-08-31 08:05:00,B,002,A,001.10,40.75,-74,40.74,-74,casual
+T5,classic_bike,2025-08-31 08:00:00,2025-08-31 08:08:00,B,002,A,001.10,40.75,-74,40.74,-74,casual
+T6,classic_bike,2025-09-01 07:00:00,2025-09-01 09:00:00,B,002,A,001.10,40.75,-74,40.74,-74,casual

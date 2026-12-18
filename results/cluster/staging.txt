@@ -1,0 +1,17 @@
+salloc: Granted job allocation 471
+2026-12-18T10:41:07+08:00 copied SHA256SUMS
+2026-12-18T10:41:09+08:00 copied m7.tgz
+2026-12-18T10:41:11+08:00 copied m8.tgz
+2026-12-18T10:41:13+08:00 copied m9.tgz
+hdmap-node02 verified 17 files
+hdmap-node04 verified 17 files
+hdmap-node03 verified 17 files
+hdmap-node01 verified 17 files
+salloc: Granted job allocation 474
+2026-12-18T10:43:48+08:00 copied SHA256SUMS
+2026-12-18T10:43:50+08:00 copied m7.tgz
+2026-12-18T10:43:51+08:00 copied m8.tgz
+2026-12-18T10:43:53+08:00 copied m9.tgz
+hdmap-node06 verified 17 files
+hdmap-node05 verified 17 files
+hdmap-node07 verified 17 files

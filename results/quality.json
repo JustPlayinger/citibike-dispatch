@@ -1,0 +1,16 @@
+{
+  "valid": 15344656,
+  "missing_station": 52377,
+  "rows": 15397033,
+  "conflict_rows": 0,
+  "duplicate_rows": 0,
+  "unique": 15344656,
+  "no_coord_events": 1,
+  "hourly_keys": 3365727,
+  "stations": 2296,
+  "unlocated": 0,
+  "new_stations": 16,
+  "excluded_peak_events": 466,
+  "cache_used": true,
+  "engine": "DuckDB 1.4.3"
+}

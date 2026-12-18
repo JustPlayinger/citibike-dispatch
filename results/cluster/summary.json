@@ -1,0 +1,75 @@
+{
+  "bytes": 3006543269,
+  "jar": "7ee1d248e4e4160d9772eb2e86feb90b2ad1891fdeeef463f5df278108e3a813",
+  "files": "19d3bcd667748cdabfac4bbae3dd51d5adbfc4e1d61c801d5e1b6c24f3a6ed1c",
+  "reference": "O/kQnAjMXIpmSbK3abp4qtOUcLti0PcqprIBdlJz45o=",
+  "summary": [
+    {
+      "nodes": 1,
+      "job": "477",
+      "app": "app-20261218104505-0000",
+      "hostnames": [
+        "hdmap-node05"
+      ],
+      "times": [
+        72.9358,
+        71.778,
+        72.03
+      ],
+      "median": 72.03,
+      "warmup": 79.1207,
+      "speedup": 1.0,
+      "efficiency": 1.0,
+      "seconds_with_setup_and_warmup": 312.0,
+      "shuffle": 1576268069,
+      "remote": 0,
+      "longest": 2293
+    },
+    {
+      "nodes": 2,
+      "job": "478",
+      "app": "app-20261218104505-0000",
+      "hostnames": [
+        "hdmap-node06",
+        "hdmap-node07"
+      ],
+      "times": [
+        38.7415,
+        37.7674,
+        38.0719
+      ],
+      "median": 38.0719,
+      "warmup": 44.8911,
+      "speedup": 1.8919465537574958,
+      "efficiency": 0.9459732768787479,
+      "seconds_with_setup_and_warmup": 176.0,
+      "shuffle": 1576266902,
+      "remote": 788233443,
+      "longest": 2359
+    },
+    {
+      "nodes": 4,
+      "job": "479",
+      "app": "app-20261218104548-0000",
+      "hostnames": [
+        "hdmap-node01",
+        "hdmap-node02",
+        "hdmap-node03",
+        "hdmap-node04"
+      ],
+      "times": [
+        20.6452,
+        20.4677,
+        20.3804
+      ],
+      "median": 20.4677,
+      "warmup": 26.0955,
+      "speedup": 3.519203427839962,
+      "efficiency": 0.8798008569599906,
+      "seconds_with_setup_and_warmup": 105.0,
+      "shuffle": 1576269248,
+      "remote": 1182236548,
+      "longest": 2252
+    }
+  ]
+}

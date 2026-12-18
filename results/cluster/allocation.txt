@@ -1,0 +1,32 @@
+2026-12-18T10:45:54+08:00
+JOBID PARTITION NAME STATE TIME NODES CPUS NODELIST
+479 compute interactive RUNNING 0:20 4 24 slurm-node[01-04]
+477 compute interactive RUNNING 1:02 1 6 slurm-node05
+478 compute interactive RUNNING 1:02 2 12 slurm-node[06-07]
+JobId=477 JobName=interactive
+   SubmitTime=2026-12-18T10:44:52 EligibleTime=2026-12-18T10:44:52
+   StartTime=2026-12-18T10:44:52 EndTime=2026-12-18T11:02:52 Deadline=N/A
+   ReqNodeList=slurm-node05 ExcNodeList=(null)
+   NodeList=slurm-node05
+   NumNodes=1 NumCPUs=6 NumTasks=1 CPUs/Task=6 ReqB:S:C:T=0:0:*:*
+   AllocTRES=cpu=6,mem=12G,node=1,billing=6
+JobId=478 JobName=interactive
+   SubmitTime=2026-12-18T10:44:52 EligibleTime=2026-12-18T10:44:52
+   StartTime=2026-12-18T10:44:52 EndTime=2026-12-18T10:59:52 Deadline=N/A
+   ReqNodeList=slurm-node[06-07] ExcNodeList=(null)
+   NodeList=slurm-node[06-07]
+   NumNodes=2 NumCPUs=12 NumTasks=2 CPUs/Task=6 ReqB:S:C:T=0:0:*:*
+   AllocTRES=cpu=12,mem=24G,node=2,billing=12
+JobId=479 JobName=interactive
+   SubmitTime=2026-12-18T10:45:34 EligibleTime=2026-12-18T10:45:34
+   StartTime=2026-12-18T10:45:34 EndTime=2026-12-18T10:57:34 Deadline=N/A
+   ReqNodeList=slurm-node[01-04] ExcNodeList=(null)
+   NodeList=slurm-node[01-04]
+   NumNodes=4 NumCPUs=24 NumTasks=4 CPUs/Task=6 ReqB:S:C:T=0:0:*:*
+   AllocTRES=cpu=24,mem=48G,node=4,billing=24
+9fe4486325c3ec2b8f1b8ceedafeda325f242ba669bc3ad8c0d2c434b9d2d3be  src/BikeJobs.java
+f9bb696a17450a76a61b794f9e8f8fca5bfbeae950e1e5aca0a8b104baa0e368  src/BikeSpark.java
+7ee1d248e4e4160d9772eb2e86feb90b2ad1891fdeeef463f5df278108e3a813  spark-bike.jar
+72549d6e2e3ca9a57c4e9ed5f204a53c9ddc5d9c293f2ab1234e51365d102bf9  scripts/slurm_spark.sh
+cb3967b44afcf7b2846f14e54ba1fcefc7f8296d1fd77aaad95ff27138e6f353  scripts/stage_slurm.sh
+19d3bcd667748cdabfac4bbae3dd51d5adbfc4e1d61c801d5e1b6c24f3a6ed1c  SHA256SUMS
